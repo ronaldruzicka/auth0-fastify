@@ -1,10 +1,6 @@
 {
   "name": "auth0-fastify",
   "version": "1.0.0",
-  "workspaces": [
-    "packages/*",
-    "examples/*"
-  ],
   "scripts": {
     "build": "turbo run build",
     "clean": "turbo run clean",
@@ -14,8 +10,7 @@
   },
   "author": "",
   "license": "ISC",
-  "description": "",
-  "packageManager": "npm@10.1.0",
+  "packageManager": "pnpm@9.0.0",
   "devDependencies": {
     "turbo": "^2.4.4",
     "typedoc": "^0.27.9"

@@ -19,7 +19,7 @@ fastify.register(() => {
     },
     async (request: FastifyRequest, reply) => {
       return `Hello, ${request.user.sub}`;
-    }
+    },
   );
 });
 
@@ -31,7 +31,7 @@ fastify.register(() => {
     },
     async (request: FastifyRequest, reply) => {
       return `Hello, ${request.user.sub}`;
-    }
+    },
   );
 });
 
